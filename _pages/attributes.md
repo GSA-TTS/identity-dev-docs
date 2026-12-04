@@ -218,6 +218,23 @@ Requires the `phone` scope.
     </tr>
     <tr>
 <td markdown="1">
+  **Phone Verified<sup>*</sup>**<br />Whether records indicate that the phone number is associated with the user.
+</td>
+<td></td>
+<td>
+{{ checkmark }}
+</td>
+<td markdown="1">
+`phone_verified` (boolean, null)
+
+Requires the `phone` scope.
+</td>
+<td markdown="1">
+`phone_verified` (boolean, null)
+</td>
+    </tr>
+    <tr>
+<td markdown="1">
 **Date of birth**<br />Formatted as [ISO 8601:2004](https://en.wikipedia.org/wiki/ISO_8601), for example: `YYYY-MM-DD`.
 </td>
 <td></td>
