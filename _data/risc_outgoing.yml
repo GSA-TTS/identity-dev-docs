@@ -38,7 +38,7 @@
   event_type: https://schemas.openid.net/secevent/risc/event-type/account-disabled
   spec_url: "https://openid.net/specs/openid-risc-event-types-1_0-ID1.html#account-disabled"
   description: >
-    Login.gov pushes this event when a user account suspended.
+    Login.gov pushes this event when a user account is suspended.
   payload_schema:
     - key: subject
       description: An event will include a **subject** object, with the following keys
@@ -75,7 +75,7 @@
   event_type: https://schemas.openid.net/secevent/risc/event-type/account-enabled
   spec_url: "https://openid.net/specs/openid-risc-event-types-1_0-ID1.html#account-enabled"
   description: >
-    Login.gov pushes this event when a user account reinstated.
+    Login.gov pushes this event when a user account is reinstated.
   payload_schema:
     - key: subject
       description: An event will include a **subject** object, with the following keys
