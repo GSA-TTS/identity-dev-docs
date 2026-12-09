@@ -14,7 +14,7 @@ title: Partner Portal Release Notes
 * Improve push notification URL description
 
 ### Bug Fixes
-* Fix Titles and Descriptions"
+* Fix Accordion Access Level Titles and Descriptions"
 %}
 
 {% include accordion.html id="track-2026-11-19"
