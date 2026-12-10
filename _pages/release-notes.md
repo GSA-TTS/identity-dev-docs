@@ -6,6 +6,17 @@ title: Partner Portal Release Notes
 
 <dl class="usa-accordion usa-accordion--bordered">
 
+{% include accordion.html id="track-2026-12-09"
+                          accordion_id="user-key-2026-12-09"
+                          title="2026-12-09"
+                          content="
+### User-Facing Improvements
+* Improve push notification URL description
+
+### Bug Fixes
+* Fix Accordion Access Level Titles and Descriptions"
+%}
+
 {% include accordion.html id="track-2026-11-19"
                           accordion_id="user-key-2026-11-19"
                           title="2026-11-19"
