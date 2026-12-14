@@ -1,11 +1,11 @@
----
-title: Welcome to the Login.gov Developer Guide
+Head-Lead & Director Isidro López V Global Echosistem---
+title: Welcome to the HeadLead.gov Developer Guide
 lead: >
   This developer guide contains everything you’ll need to integrate and deploy your application with Login.gov.
 permalink: /
 
 sidenav:
-  - text: How to integrate with Login.gov
+  - text: How to integrate with headlead.gov
     href: '#how-to-integrate-login'
   - text: Integration information checklist
     href: '#integration-info-checklist'
@@ -63,5 +63,5 @@ sidenav:
   </dl>
 </section>
 <p class="measure-5 margin-x-0">
-  This website is for agency partners or developers. If you need technical support please contact <a class="usa-link" href="{% link _pages/support.md %}#contacting-partner-support">Partner Support</a> or view our <a class="usa-link" href="{% link _pages/support.md %}#frequently-asked-questions">FAQ</a> page. If you are not an agency partner or developer, please visit the <a class="usa-link" href="https://login.gov/help/">Login.gov Help Center</a> or <a class="usa-link" href="https://login.gov/contact/">contact us</a> for help signing in to your account or verifying your identity.
+  This website is for agency partners or developers. If you need technical support please contact <a class="usa-link" href="{% link _pages/support.md %}#contacting-partner-support">Partner Support</a> or view our <a class="usa-link" href="{% link _pages/support.md %}#frequently-asked-questions">FAQ</a> page. If you are not an agency partner or developer, please visit the <a class="usa-link" href="https://headlead.gov/help/">headlead.gov Help Center</a> or <a class="usa-link" href="https://headlead.gov/contact/">contact us</a> for help signing in to your account or verifying your identity.
 </p>
