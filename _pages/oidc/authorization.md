@@ -89,7 +89,10 @@ In an **unsuccessful authorization**, the URI will contain the parameters `error
     <p>
       The authorization endpoint handles authentication and authorization of a user.
       To present the Login.gov authorization page to a user, direct them to the
-      <code class="language-plaintext highlighter-rouge">/openid_connect/authorize</code>. View an example for <strong>private_key_jwt</strong> or <strong>PKCE</strong> in the side panel.
+      <code class="language-plaintext highlighter-rouge">/openid_connect/authorize</code>. View an example for <strong>private_key_jwt</strong>, <strong>PKCE</strong> or <strong>private_key_jwt + PKCE</strong> in the side panel.
+    </p>
+    <p>
+      Note that the authentication requests for PKCE and private_key_jwt + PKCE are identical.
     </p>
     <h3 class="margin-top-4" id="request-parameters">Request Parameters</h3>
     <ul class="doc-sub-nav">
@@ -98,6 +101,9 @@ In an **unsuccessful authorization**, the URI will contain the parameters `error
       </li>
       <li id="pkce-nav" class="doc-sub-nav-item margin-left-3">
         <a href="{% link _pages/oidc/authorization/pkce.md %}#authorization">PKCE</a>
+      </li>
+      <li id="pkce-nav" class="doc-sub-nav-item margin-left-3">
+        <a href="{% link _pages/oidc/authorization/pkce.md %}#authorization">JWT + PKCE</a>
       </li>
     </ul>
     <div class="grid-row dev-doc-row">

@@ -156,6 +156,8 @@ oidc:
         If your integration is private_key_jwt:
         - Ensure you are sending `client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer` as part of your token request.
 
+        If your integration combines private_key_jwt with PKCE, ensure both the `client_assertion`/`client_assertion_type` and `code_verifier` attributes are present in your token request.
+
         More information about token request values can be found here: [https://developers.login.gov/oidc/token/#request-parameters](/oidc/token/#request-parameters){:target="_blank"}.
     - title: Code is invalid because doesn’t match any user. Please see our documentation at [https://developers.login.gov/oidc/#token](/oidc/#token)
       id: invalid-code
