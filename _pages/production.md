@@ -107,6 +107,8 @@ When you have the components required, follow these steps to create your product
     - OpenID Connect PKCE
     - SAML
 
+    If you want to combine private_key_jwt with PKCE for extra security, select "OpenID Connect Private Key JWT" here — this is not a separate protocol selection. Your application opts in to the combined flow at runtime by also sending the PKCE parameters described in the [OIDC Token documentation]({{ site.baseurl }}/oidc/token/#token).
+
 1. Select the Identity Assurance Level (IAL), default Authentication Assurance Level (AAL), and the default attribute bundle if using SAML. For OIDC, the attributes can only be requested via the `scope` parameter in the authentication request. Select the Next button to move on to the issuer.
 
 1. Enter the issuer, a unique string to identify the application in the Identity Provider (IdP). Select the Next button to move on to the next step.

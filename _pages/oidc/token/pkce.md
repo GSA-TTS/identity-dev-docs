@@ -27,11 +27,12 @@ sidenav:
   <div class="desktop:grid-col-8 mobile:grid-col-full">
     <h2 id="token">Token</h2>
     <p>Clients use the token endpoint to exchange the authorization code for an  <code class="language-plaintext highlighter-rouge">access_token</code>. This token is needed to access the user info endpoint. To request a token, send a HTTP POST request to the /api/openid_connect/token endpoint.</p> 
-    <p>View an example for <strong>private_key_jwt</strong> or <strong>PKCE</strong> in the side panel.</p>
+    <p>View an example for <strong>private_key_jwt</strong>, <strong>PKCE</strong>, or <strong>private_key_jwt + PKCE</strong> in the side panel.</p>
     <h3 class="margin-top-4" id="request-parameters">Request Parameters</h3>
     <ul class="doc-sub-nav">
       <li id="jwt-nav" class="doc-sub-nav-item margin-left-neg-3"><a href="{% link _pages/oidc/token.md %}#token">JWT</a></li>
-      <li id="pkce-nav" class="doc-sub-nav-item code-button__selected margin-left-3"><a href="{% link _pages/oidc/token/pkce.md %}#token">PKCE</a></li> 
+      <li id="pkce-nav" class="doc-sub-nav-item code-button__selected margin-left-3"><a href="{% link _pages/oidc/token/pkce.md %}#token">PKCE</a></li>
+      <li id="jwt-pkce-nav" class="doc-sub-nav-item margin-left-3"><a href="{% link _pages/oidc/token/jwt-pkce.md %}#token">JWT + PKCE</a></li>
     </ul>
     <div class="dev-doc-row">
       <div class="grid-row">
@@ -57,6 +58,7 @@ sidenav:
         </div>
       </div>
     </div>
+    <p class="text-italic">To combine PKCE with private_key_jwt for extra security, also send the <code class="language-plaintext highlighter-rouge">client_assertion</code> and <code class="language-plaintext highlighter-rouge">client_assertion_type</code> parameters described on the <a class="usa-link" href="{% link _pages/oidc/token/jwt-pkce.md %}#token">JWT + PKCE</a> tab.</p>
     <div class="grid-row dev-doc-row">
       <div class="grid-col-5">
         <h4>grant_type</h4>
