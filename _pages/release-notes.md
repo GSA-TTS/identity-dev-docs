@@ -6,6 +6,14 @@ title: Partner Portal Release Notes
 
 <dl class="usa-accordion usa-accordion--bordered">
 
+{% include accordion.html id="track-2026-12-18"
+                          accordion_id="user-key-2026-12-18"
+                          title="2026-12-18"
+                          content="
+### Bug Fixes
+* Update total auths summary under usage to include all auths. Previously this was only counting once some users who authenticated multiple times throughout the month. Since this is the usage report, it should count every usage."
+%}
+
 {% include accordion.html id="track-2026-12-09"
                           accordion_id="user-key-2026-12-09"
                           title="2026-12-09"
