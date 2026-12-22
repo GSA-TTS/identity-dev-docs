@@ -6,6 +6,20 @@ title: Partner Portal Release Notes
 
 <dl class="usa-accordion usa-accordion--bordered">
 
+{% include accordion.html id="track-2026-12-22"
+                          accordion_id="user-key-2026-12-22"
+                          title="2026-12-22"
+                          content="
+### User-Facing Improvements
+* Add 'Proofing Handoff Finalization Issues' to user friction chart — new data may not show up until January
+* Adding weekly reports to CSV, limited to internal admins for now
+* First steps to adding Categories to CSV
+* Add two previous months of data to the reports CSV. This is potentially a breaking change because it updates the CSV download's column headers.
+
+### Bug Fixes
+* Update handling of config promotion requests to work with suspended Zendesk tickets and log more information"
+%}
+
 {% include accordion.html id="track-2026-12-18"
                           accordion_id="user-key-2026-12-18"
                           title="2026-12-18"
