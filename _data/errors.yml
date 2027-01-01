@@ -157,7 +157,7 @@ oidc:
         - Ensure you are sending `client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer` as part of your token request.
 
         More information about token request values can be found here: [https://developers.login.gov/oidc/token/#request-parameters](/oidc/token/#request-parameters){:target="_blank"}.
-    - title: Code is invalid because doesn’t match any user. Please see our documentation at [https://developers.login.gov/oidc/#token](/oidc/#token)
+    - title: Code is invalid because doesn’t match any user
       id: invalid-code
       accordion-id: invalid_code
       content: |
