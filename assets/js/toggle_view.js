@@ -16,9 +16,18 @@ const samlLogoutTab2Button = document.getElementById('saml_logout_tab2_button');
 const samlLogoutResponseTab1Button = document.getElementById('saml_logout_response_tab1_button');
 const samlLogoutResponseTab2Button = document.getElementById('saml_logout_response_tab2_button');
 
+function setPressed(button, isPressed) {
+  button.classList.toggle('code-button__selected', isPressed);
+  button.setAttribute('aria-pressed', String(isPressed));
+}
+
+document.querySelectorAll('button.code-button[data-selector]').forEach((button) => {
+  button.setAttribute('aria-pressed', String(button.classList.contains('code-button__selected')));
+});
+
 function hideTabTwoCode(evt) {
   const errorButton = document.getElementById(`${evt.currentTarget.dataset.selector}_tab2_button`);
-  errorButton.classList.remove('code-button__selected');
+  setPressed(errorButton, false);
   const codeSnippet = document.getElementById(`${evt.currentTarget.dataset.selector}_tab2`);
   codeSnippet.hidden = true;
 }
@@ -27,20 +36,20 @@ function hideTabOneCode(evt) {
   const successButton = document.getElementById(
     `${evt.currentTarget.dataset.selector}_tab1_button`,
   );
-  successButton.classList.remove('code-button__selected');
+  setPressed(successButton, false);
   const codeSnippet = document.getElementById(`${evt.currentTarget.dataset.selector}_tab1`);
   codeSnippet.hidden = true;
 }
 
 function showTabOneCode(evt) {
-  evt.currentTarget.classList.add('code-button__selected');
+  setPressed(evt.currentTarget, true);
   const codeSnippet = document.getElementById(`${evt.currentTarget.dataset.selector}_tab1`);
   codeSnippet.hidden = false;
   hideTabTwoCode(evt);
 }
 
 function showTabTwoCode(evt) {
-  evt.currentTarget.classList.add('code-button__selected');
+  setPressed(evt.currentTarget, true);
   const codeSnippet = document.getElementById(`${evt.currentTarget.dataset.selector}_tab2`);
   codeSnippet.hidden = false;
   hideTabOneCode(evt);
