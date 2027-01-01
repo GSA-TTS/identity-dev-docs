@@ -350,7 +350,17 @@ KS0KvsV0eIRIhvg8wGdN6luIgsXi4nqp9ZY3OF2ft2fUwsk5rk2O_e2-I2Lf8yj0HN1BQ8IIAChWB9_d
   Time at which the JWT expires (12 hours after it was issued), an integer timestamp representing the number of seconds since the Unix Epoch.
 
 ### Response
-Login.gov will interpret any response other than a 200-level status as a failure, and will ignore any response body. Failure requests may be retried.
+Login.gov will interpret any response other than a 200-level status as a failure, and will ignore any response body.
+
+Login.gov sends the event again if your server can't be reached, or if it answers with a 408, a 429 or any 500-level status:
+
+* Each event is sent up to 11 times over about 7 hours. The first waits are a few seconds and the later ones are up to about 3 hours.
+* If your answer has a `Retry-After` header, Login.gov waits at least that long.
+* The same token is sent each time. Its `jti` doesn't change, so you can use it to ignore an event you have already handled.
+* An event is never sent after its token expires, 12 hours after it was issued.
+* If many requests to your address fail in a row, Login.gov stops sending to it for 15 minutes at a time. Waiting events are sent afterwards, if their tokens are still valid.
+
+Any other 400-level status means that you refused the event. Login.gov doesn't send it again.
 
 [openid-risc-events]: https://openid.net/specs/openid-risc-event-types-1_0-ID1.html
 
