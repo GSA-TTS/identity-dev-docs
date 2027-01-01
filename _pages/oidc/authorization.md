@@ -174,7 +174,7 @@ In an **unsuccessful authorization**, the URI will contain the parameters `error
           <h4 class="clearfix">state</h4>
         </div>
         <div class="grid-col-7">
-          <p>A unique value, at least 22 characters in length, used for maintaining state between the request and the callback. This value will be returned to the client on a successful authorization.</p>
+          <p>A unique value, at least 22 characters in length, used for maintaining state between the request and the callback. This value will be returned to the client in the authorization response.</p>
         </div>
       </div>
     </div>

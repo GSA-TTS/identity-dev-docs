@@ -3,7 +3,7 @@
   accept-charset="UTF-8"
   action="https://search.usa.gov/search"
   class="usa-search{% if include.size %} usa-search--{{ include.size }}{% endif %}"
-  id="search_form"
+  id="search-form-{{ include.id }}"
   method="get"
   role="search"
 >
@@ -11,7 +11,7 @@
   <input
     type="hidden"
     name="affiliate"
-    id="affiliate"
+    id="affiliate-{{ include.id }}"
     value="developers-login-gov"
     autocomplete="off"
   />

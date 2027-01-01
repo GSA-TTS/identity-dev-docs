@@ -35,21 +35,19 @@ sidenav:
 Correct Example
 
 ```ruby
-code_verifier = SecureRandom.hex
-=> "5787d673fb784c90f0e309883241803d"
-code_challenge = Digest::SHA256.digest(code_verifier)
-=> "\xD4\x15)\xC7-\xFBJ\x82\x0F\x98\xAC=\xEB\x06\xDD\xE8\xC0\xDC\xBD\xAC\x8Ebm\xE9\xB5?\xB3m\xEE\x8B\xFF3" # binary digest
-url_safe_code_challenge = Base64.urlsafe_encode64(code_challenge)
-# RFC 4648 URL-safe Base64 encoding replaces "+" with "-" and "/" with "_"
-=> "1BUpxy37SoIPmKw96wbd6MDcvayOYm3ptT-zbe6L_zM="
+code_verifier = SecureRandom.hex(32)
+=> "d1e9e1f0ba4fd10bf77ebb83f10afd562d69c2dc6c0e8b034016a193a24a896f"
+code_challenge = Digest::SHA256.urlsafe_base64digest(code_verifier)
+# RFC 4648 URL-safe Base64 encoding replaces "+" with "-" and "/" with "_", and
+# RFC 7636 leaves off the "=" padding at the end
+=> "HZ8-QWbAfgkA5G35XxwRmSve_kL992nGkbduoZy9lNM"
 ```
 
 Incorrect Example
 
 ```ruby
-=> "1BUpxy37SoIPmKw96wbd6MDcvayOYm3ptT-zbe6L_zM"
-Base64.encode64(code_challenge) # wrong and URL-unsafe encoding
-=> "1BUpxy37SoIPmKw96wbd6MDcvayOYm3ptT+zbe6L/zM=" # wrong and URL-unsafe encoding
+Base64.encode64(Digest::SHA256.digest(code_verifier)) # not the URL-safe encoding
+=> "HZ8+QWbAfgkA5G35XxwRmSve/kL992nGkbduoZy9lNM=\n"
 ```
 {% endcapture %}
 
@@ -233,7 +231,7 @@ In an **unsuccessful authorization**, the URI will contain the parameters `error
         </div>
         <div class="grid-col-7">
           <p>
-            A unique value, at least 22 characters in length, used for maintaining state between the request and the callback. This value will be returned to the client on a successful authorization.
+            A unique value, at least 22 characters in length, used for maintaining state between the request and the callback. This value will be returned to the client in the authorization response.
           </p>
         </div>
       </div>
@@ -263,7 +261,7 @@ In an **unsuccessful authorization**, the URI will contain the parameters `error
         </div>
         <div class="grid-col-7">
           <p>
-            If you know that a user would prefer one of our alternative language translations (currently Spanish or French), you can include the <code class="language-plaintext highlighter-rouge">locale</code> parameter to specify the language Login.gov should use (either <code class="text-lowercase">ES</code> for Spanish or <code class="text-lowercase">FR</code> for French).
+            If you know that a user would prefer one of our alternative language translations - currently Spanish, French or Chinese (Simplified) - you can include the <code class="language-plaintext highlighter-rouge">locale</code> parameter to specify the language Login.gov should display. Use either <code class="text-lowercase">ES</code> for Spanish, <code class="text-lowercase">FR</code> for French, or <code class="text-lowercase">ZH</code> for Chinese (Simplified).
           </p>
         </div>
       </div>

@@ -39,7 +39,7 @@ The user info response will be a JSON object containing [user attributes]({{ sit
       </div>
       <div class="grid-col-7">
         <p>
-          The issuer of the response, which will be the URL of the Login.gov IdP, for example: <code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov</code>
+          The issuer of the response, which will be the URL of the Login.gov IdP, for example: <code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov/</code>
         </p>
       </div>
     </div>
@@ -49,7 +49,7 @@ The user info response will be a JSON object containing [user attributes]({{ sit
       </div>
       <div class="grid-col-7">
         <p>
-          The timestamp of the user's last authentication event (seconds since the Unix Epoc).
+          The timestamp of the user's last authentication event (seconds since the Unix Epoch).
         </p>
       </div>
     </div>
@@ -91,7 +91,7 @@ The user info response will be a JSON object containing [user attributes]({{ sit
           This attribute is only available for integrations that are permitted to use our identity verification service. If the "Level of Service" in your Partner Portal configuration is "Authentication only", this attribute will always be <code class="language-plaintext highlighter-rouge">null</code>, even if the user is verified.
         </p>
         <ul>
-          <li>Requires the <code class="language-plaintext highlighter-rouge">profile:verified_at</code> scope</li>
+          <li>Requires the <code class="language-plaintext highlighter-rouge">profile</code> or <code class="language-plaintext highlighter-rouge">profile:verified_at</code> scope</li>
         </ul> 
       </div>
     </div>

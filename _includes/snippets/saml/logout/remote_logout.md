@@ -16,7 +16,7 @@ All remote logout requests must be signed — we require RSA SHA-256 signatures 
 An example remote logout request payload, with indentation added for readability.
 
 ```xml
-<samlp:LogoutRequest Destination='https://idp.int.identitysandbox.gov/api/saml/remotelogout'
+<samlp:LogoutRequest Destination='https://idp.int.identitysandbox.gov/api/saml/remotelogout{{ site.data.saml.year.current }}'
                 ID='_7b95749b-362f-4048-900b-b8e5b839c72b'
                 IssueInstant='2017-02-23T20:36:48Z'
                 Version='2.0'
@@ -46,7 +46,7 @@ An example remote logout request payload, with indentation added for readability
 </ds:X509Data>
 </ds:KeyInfo>
 </ds:Signature>
-<saml:NameID Format='urn:oasis:names:tc:SAML:1.1:nameid-format:persistent'>4985175e-3ddb-489a-a92c-c981cd15e3ca</saml:NameID>
+<saml:NameID Format='urn:oasis:names:tc:SAML:2.0:nameid-format:persistent'>4985175e-3ddb-489a-a92c-c981cd15e3ca</saml:NameID>
 </samlp:LogoutRequest>
 ```
 
