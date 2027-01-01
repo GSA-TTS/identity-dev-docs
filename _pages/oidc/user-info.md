@@ -39,7 +39,7 @@ The user info response will be a JSON object containing [user attributes]({{ sit
       </div>
       <div class="grid-col-7">
         <p>
-          The issuer of the response, which will be the URL of the Login.gov IdP, for example: <code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov</code>
+          The issuer of the response, which will be the URL of the Login.gov IdP, for example: <code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov/</code>
         </p>
       </div>
     </div>

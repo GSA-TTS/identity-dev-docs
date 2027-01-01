@@ -112,7 +112,7 @@ JWTs must be signed by the client application's private key using **RS256**, the
         Must be **iss-sub**, this indicates the **sub** is the subject provided by the original issuer (Login.gov)
 
       * **iss**
-        This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov`. In production, this is `https://secure.login.gov/`.
+        This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov/`. In production, this is `https://secure.login.gov/`.
 
 
       * **sub**
@@ -129,7 +129,7 @@ JWTs must be signed by the client application's private key using **RS256**, the
     "<$EVENT_TYPE>": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       },
       "occurred_at": 1590000000
@@ -151,7 +151,7 @@ For a Security Event like this:
     "https://schemas.login.gov/secevent/risc/event-type/authorization-fraud-detected": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "123d4f56-jkl7-891011-t12vw-y13a1415d1617ghi18"
       },
       "occurred_at": 1590000000
@@ -292,7 +292,7 @@ With a JWT payload:
     "https://schemas.openid.net/secevent/risc/event-type/account-purged": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "123d4f56-jkl7-891011-t12vw-y13a1415d1617ghi19"
       }
     }
@@ -338,7 +338,7 @@ KS0KvsV0eIRIhvg8wGdN6luIgsXi4nqp9ZY3OF2ft2fUwsk5rk2O_e2-I2Lf8yj0HN1BQ8IIAChWB9_d
   Time at which the JWT was issued, an integer timestamp representing the number of seconds since the Unix Epoch.
 
 * **iss** (string)
-  The issuer of this SET, which will be Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov`. In production, this is `https://secure.login.gov`.
+  The issuer of this SET, which will be Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov/`. In production, this is `https://secure.login.gov/`.
 
 * **jti** (required)
   JWT Identifier. This will be a random, unique identifier for this event, you should be able to de-duplicate based on this.

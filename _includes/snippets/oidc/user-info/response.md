@@ -15,7 +15,7 @@
   "locale": "en",
   "family_name": "Smith",
   "given_name": "John",
-  "iss": "https://idp.int.identitysandbox.gov",
+  "iss": "https://idp.int.identitysandbox.gov/",
   "phone": "+18881112222",
   "phone_verified": true,
   "social_security_number": "111223333",
