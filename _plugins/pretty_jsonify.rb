@@ -6,7 +6,7 @@ module LoginGov
       json = if input.kind_of?(String)
         JSON.parse(input)
       else
-        json
+        input
       end
 
       JSON.pretty_generate(json)

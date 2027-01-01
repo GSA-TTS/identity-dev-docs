@@ -18,7 +18,7 @@
         - key: iss
           type: string
           description: >
-            This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov`
+            This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov/`
         - key: sub
           type: string
           description: >
@@ -27,7 +27,7 @@
     "https://schemas.openid.net/secevent/risc/event-type/account-purged": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       }
     }
@@ -50,7 +50,7 @@
         - key: iss
           type: string
           description: >
-            This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov`
+            This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov/`
         - key: sub
           type: string
           description: >
@@ -63,7 +63,7 @@
     "https://schemas.openid.net/secevent/risc/event-type/account-disabled": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       },
       "reason": "account-suspension",
@@ -87,7 +87,7 @@
         - key: iss
           type: string
           description: >
-            This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov`
+            This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov/`
         - key: sub
           type: string
           description: >
@@ -96,7 +96,7 @@
     "https://schemas.openid.net/secevent/risc/event-type/account-enabled": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       }
     }
@@ -115,7 +115,7 @@
     "https://schemas.login.gov/secevent/risc/event-type/mfa-limit-account-locked": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       }
     }
@@ -132,7 +132,7 @@
     "https://schemas.openid.net/secevent/risc/event-type/recovery-activated": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       }
     }
@@ -149,7 +149,7 @@
     "https://schemas.login.gov/secevent/risc/event-type/password-reset": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       }
     }
@@ -168,7 +168,7 @@
     "https://schemas.openid.net/secevent/risc/event-type/recovery-information-changed": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       }
     }
@@ -187,7 +187,7 @@
     "https://schemas.login.gov/secevent/risc/event-type/reproof-completed": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       }
     }

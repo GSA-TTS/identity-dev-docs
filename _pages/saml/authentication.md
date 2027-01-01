@@ -38,7 +38,7 @@ To request specific attributes, list them (comma-separated) as the query paramet
 
 #### Example specifying IAL, AAL, and attributes
 
-A proofed identity request at AAL2, with phishing resistent MFA, for email, phone, first name, last name, and SSN might look like:
+A proofed identity request at AAL2, with phishing resistant MFA, for email, phone, first name, last name, and SSN might look like:
 
 ```xml
 <samlp:AuthnRequest ...>
@@ -82,7 +82,7 @@ A proofed identity request at AAL2, with phishing resistent MFA, for email, phon
         </div>
         <div class="grid-col-7">
           <p>If you need to pass any information about the request back to your application after the authentication process is complete (e.g. the path to direct the user to), you can include a RelayState query parameter with up to 80 bytes of information. This will be included in the response back to your application as per section 3.4.3 of the <a class="usa-link usa-link--external" href="https://docs.oasis-open.org/security/saml/v2.0/saml-bindings-2.0-os.pdf">SAML v2.0 bindings spec</a>.</p>
-          <p><code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov/api/saml/auth2023?SAMLRequest=${SAML_REQUEST}&amp;RelayState=${RELAY_STATE}</code></p>
+          <p><code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov/api/saml/auth{{ site.data.saml.year.current }}?SAMLRequest=${SAML_REQUEST}&amp;RelayState=${RELAY_STATE}</code></p>
         </div>
       </div>
     </div>
@@ -92,8 +92,8 @@ A proofed identity request at AAL2, with phishing resistent MFA, for email, phon
           <h4>Language Selection</h4>
         </div>
         <div class="grid-col-7">
-          <p>If you know that a user would prefer one of our alternative language translations (currently Spanish or French), you can include the <code class="language-plaintext highlighter-rouge">locale</code> parameter to specify the language Login.gov should use (either <code class="text-lowercase">ES</code> for Spanish or <code class="text-lowercase">FR</code> for French), e.g.:</p>
-          <p><code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov/api/saml/auth2023?SAMLRequest=${SAML_REQUEST}&amp;locale=es</code></p>
+          <p>If you know that a user would prefer one of our alternative language translations (currently Spanish, French or Chinese (Simplified)), you can include the <code class="language-plaintext highlighter-rouge">locale</code> parameter to specify the language Login.gov should use (<code class="text-lowercase">ES</code> for Spanish, <code class="text-lowercase">FR</code> for French or <code class="text-lowercase">ZH</code> for Chinese (Simplified)), e.g.:</p>
+          <p><code class="language-plaintext highlighter-rouge">https://idp.int.identitysandbox.gov/api/saml/auth{{ site.data.saml.year.current }}?SAMLRequest=${SAML_REQUEST}&amp;locale=es</code></p>
         </div>
       </div>
     </div>

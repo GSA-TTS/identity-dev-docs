@@ -31,7 +31,7 @@ oidc:
         ##### Why it's happening
         Your authentication request specified an Identity Verification (IdV) level of service, but your application is registered as "Authentication Only."
         ##### What to do:
-        If your application is Authentication Only, check the value of your `acr_values` parameter and ensure that it does **not** include `http://idmanagement.gov/ns/assurance/ial/2`.
+        If your application is Authentication Only, check the value of your `acr_values` parameter and ensure that it does **not** include an identity verification value, such as `urn:acr.login.gov:verified` or `http://idmanagement.gov/ns/assurance/ial/2`.
         If you believe your application **SHOULD** be set to Identity Verification Permitted, please:
         - Reach out to your account manager to make sure your application is authorized for IdV. If it isn't, they can work with you to determine the right service level for your application.
         - If your application **is** authorized for IdV, go to the portal and update the Level of Service value to "Identity Verification Permitted."
@@ -74,7 +74,7 @@ oidc:
         You have registered a redirect URI that cannot be parsed.
         ##### What to do:
         - Check your application's configuration on the [Partner Portal](https://portal.int.identitysandbox.gov/){:target="_blank"}.
-        - Ensure that all registered redirect_uris are propertly formatted and use `https` protocol.
+        - Ensure that all registered redirect_uris are properly formatted and use `https` protocol.
     - title: redirect_uri does not match registered redirect_uri
       id: oidc-redirect-match
       accordion-id: redirect_not_match
@@ -148,7 +148,7 @@ oidc:
       accordion-id: pkce_or_private_key
       content: |
         ##### Why it's happening
-        OpenID Connect authentications must use either a PKCE or a private_key_jwt authentication menthod. Both methods require specific values to be sent in `token` endpoint request.
+        OpenID Connect authentications must use either a PKCE or a private_key_jwt authentication method. Both methods require specific values to be sent in `token` endpoint request.
         ##### What to do:
         If your integration is PKCE:
         - Ensure you are sending the `code_verifier` attribute as part of your token request. The value of this attribute is the original value of the `code_challenge` parameter sent in your original authentication request.
@@ -195,7 +195,7 @@ oidc:
       accordion-id: invalid_token_signature
       content: |
         ##### Why it's happening
-        There is no registered certificate that matches the signature of the `client_assertion` JWT that is being passed as part of the token. request.
+        There is no registered certificate that matches the signature of the `client_assertion` JWT that is being passed as part of the token request.
         ##### What to do:
         - Ensure that the public certificate that matches the private key used to sign the JWT is registered in your application's configuration in the [Partner Portal](https://portal.int.identitysandbox.gov/){:target="_blank"}.
   userinfo:

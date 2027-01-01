@@ -253,19 +253,19 @@ Requires `profile` or `profile:birthdate` scopes.
     <tr>
 <td markdown="1">
 **Social security number**<br />
-Example:<br />`111-11-1111`
+Nine digits without dashes, for example: `111111111`
 </td>
 <td></td>
 <td>
 {{ checkmark }}
 </td>
 <td markdown="1">
-`social_security_number` (string11)
+`social_security_number` (string9)
 
 Requires the `social_security_number` scope.
 </td>
 <td markdown="1">
-`ssn` (string11)
+`ssn` (string9)
 </td>
     </tr>
     <tr>
@@ -282,9 +282,9 @@ When the user's identity was last verified (or empty if it has never been verifi
 <td markdown="1">
 `verified_at` (number, null)
 
-Seconds since the Unix Epoc
+Seconds since the Unix Epoch
 
-Requires the `profile:verified_at` scope.
+Requires `profile` or `profile:verified_at` scopes.
 </td>
 <td markdown="1">
 `verified_at` (string, ISO8601 format)

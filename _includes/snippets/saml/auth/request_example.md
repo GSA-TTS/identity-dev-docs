@@ -1,7 +1,7 @@
 {% capture example %}
 ```xml
 <samlp:AuthnRequest AssertionConsumerServiceURL='https://sp.int.identitysandbox.gov/auth/saml/callback?utf8=%E2%9C%93&amp;loa=1'
-                    Destination='https://idp.int.identitysandbox.gov/api/saml/auth'
+                    Destination='https://idp.int.identitysandbox.gov/api/saml/auth{{ site.data.saml.year.current }}'
                     ID='_6fca7b78-9ab7-49f5-bd62-18c48eac3c68'
                     IssueInstant='2017-02-23T20:36:17Z'
                     Version='2.0'
@@ -31,10 +31,10 @@
     </ds:KeyInfo>
   </ds:Signature>
   <samlp:NameIDPolicy AllowCreate='true'
-                      Format='urn:oasis:names:tc:SAML:1.1:nameid-format:persistent'/>
+                      Format='urn:oasis:names:tc:SAML:2.0:nameid-format:persistent'/>
   <samlp:RequestedAuthnContext Comparison='exact'>
     <saml:AuthnContextClassRef>urn:acr.login.gov:auth-only</saml:AuthnContextClassRef>
-    <saml:AuthnContextClassRef>http://idmanagement.gov/ns/requested_attributes?ReqAttr=email,phone,first_name,last_name,ssn</saml:AuthnContextClassRef>
+    <saml:AuthnContextClassRef>http://idmanagement.gov/ns/requested_attributes?ReqAttr=email,all_emails</saml:AuthnContextClassRef>
   </samlp:RequestedAuthnContext>
 </samlp:AuthnRequest>
 ```

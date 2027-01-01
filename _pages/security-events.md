@@ -112,7 +112,7 @@ JWTs must be signed by the client application's private key using **RS256**, the
         Must be **iss-sub**, this indicates the **sub** is the subject provided by the original issuer (Login.gov)
 
       * **iss**
-        This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov`. In production, this is `https://secure.login.gov/`.
+        This is Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov/`. In production, this is `https://secure.login.gov/`.
 
 
       * **sub**
@@ -129,7 +129,7 @@ JWTs must be signed by the client application's private key using **RS256**, the
     "<$EVENT_TYPE>": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "<$SUB>"
       },
       "occurred_at": 1590000000
@@ -151,7 +151,7 @@ For a Security Event like this:
     "https://schemas.login.gov/secevent/risc/event-type/authorization-fraud-detected": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "123d4f56-jkl7-891011-t12vw-y13a1415d1617ghi18"
       },
       "occurred_at": 1590000000
@@ -177,9 +177,9 @@ Content-Type: application/secevent+jwt
 Accept: application/json
 eyJ0eXAiOiJzZWNldmVudCtqd3QiLCJhbGciOiJSUzI1NiJ9
 .
-eyJpc3MiOiJ1cm46Z292OmdzYTpvcGVuaWRjb25uZWN0OnRlc3Q6cmlzYzpzZXRzIiwianRpIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXoiLCJpYXQiOjE1OTU1MzIxNzgsImF1ZCI6Imh0dHBzOi8vaWRwLmludC5pZGVudGl0eXNhbmRib3guZ292L2FwaS9yaXNjL3NlY3VyaXR5X2V2ZW50cyIsImV2ZW50cyI6eyJodHRwczovL3NjaGVtYXMubG9naW4uZ292L3NlY2V2ZW50L3Jpc2MvZXZlbnQtdHlwZS9hdXRob3JpemF0aW9uLWZyYXVkLWRldGVjdGVkIjp7InN1YmplY3QiOnsic3ViamVjdF90eXBlIjoiaXNzX3N1YiIsImlzcyI6Imh0dHBzOi8vaWRwLmludC5pZGVudGl0eXNhbmRib3guZ292Iiwic3ViIjoiMTIzZDRmNTYtamtsNy04OTEwMTEtdDEydncteTEzYTE0MTVkMTYxN2doaTE4In0sIm9jY3VycmVkX2F0IjoxNTkwMDAwMDAwfX19
+eyJpc3MiOiJ1cm46Z292OmdzYTpvcGVuaWRjb25uZWN0OnRlc3Q6cmlzYzpzZXRzIiwianRpIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXoiLCJpYXQiOjE1OTU1MzIxNzgsImF1ZCI6Imh0dHBzOi8vaWRwLmludC5pZGVudGl0eXNhbmRib3guZ292L2FwaS9yaXNjL3NlY3VyaXR5X2V2ZW50cyIsImV2ZW50cyI6eyJodHRwczovL3NjaGVtYXMubG9naW4uZ292L3NlY2V2ZW50L3Jpc2MvZXZlbnQtdHlwZS9hdXRob3JpemF0aW9uLWZyYXVkLWRldGVjdGVkIjp7InN1YmplY3QiOnsic3ViamVjdF90eXBlIjoiaXNzLXN1YiIsImlzcyI6Imh0dHBzOi8vaWRwLmludC5pZGVudGl0eXNhbmRib3guZ292LyIsInN1YiI6IjEyM2Q0ZjU2LWprbDctODkxMDExLXQxMnZ3LXkxM2ExNDE1ZDE2MTdnaGkxOCJ9LCJvY2N1cnJlZF9hdCI6MTU5MDAwMDAwMH19fQ
 .
-O-B3WJwITdMYWaEf0MNErEdy-Hy33DQ6wi7uMYgYHkFgq4hDoIoee4_sgsaYELqEA7zehljn_7FHFVN6sQYKVBQh3OVg281i2aRFUk9SjL8dsnecV_wxz9sYLm4ndO9IOSRjX5sZ7pv6zVTjz1-pTfaYHXx0nuqzRTlm5WZ4NP47XgDXEwsiv6Z1s4VLAqnPl7yuXu_ZNIqj0ww0v6xWA2Zkt_NM8F9grZ0kx5imbVrX2zoXnO7nkBzJThUuZh_CTNRItMolY2IblzHyHYxWRvkEjCLFjtI4vtAvhGN8ZEPk16yUZ2EnY8ptvacI3ZBoG12On-POsIltZekW7JpOqg
+eI5dYZX75qOUEKXj0ID7Sf6DGiccbAjtoHwksjVAKkfBqjSaZWnjzUoIHTAix4QUhZGXAXxmUpfBr8CQM96-TOEdx0PgecKqZ8_x_isKFavGrq9CNhLKVMsSAIYVeFKK80af7LBZmJ-ECb3GJKd7tq3HBfDa_cUi3R7o2Vjq2egco3rrJlJah0PfD44_Sm5egSYlUL8Yd9PsOi85ye5ccxZa58PZokIVZ3c4jjxPiKgYkav0I6NTr-RNN39SkOEccFdwtp5bib8R6XHMRG6YS2dfb5gZILPIpWqtffeOmgjH2a2bymM1ZBtV73rCHgLUl_aZeuFScTo5bbDbOkuQxQ
 
 ```
 
@@ -285,14 +285,14 @@ With a JWT payload:
 {
   "iss": "https://idp.int.identitysandbox.gov/",
   "iat": 1595532178,
-  "exp": 1775025745,
+  "exp": 1595575378,
   "jti": "abcdefghijklmnopqrstuvwxyz",
   "aud": "https://agency.example.gov/events",
   "events": {
     "https://schemas.openid.net/secevent/risc/event-type/account-purged": {
       "subject": {
         "subject_type": "iss-sub",
-        "iss": "https://idp.int.identitysandbox.gov",
+        "iss": "https://idp.int.identitysandbox.gov/",
         "sub": "123d4f56-jkl7-891011-t12vw-y13a1415d1617ghi19"
       }
     }
@@ -308,9 +308,9 @@ Content-Type: application/secevent+jwt
 Accept: application/json
 eyJ0eXAiOiJzZWNldmVudCtqd3QiLCJraWQiOiJmNWNlMTIzOWUzOWQzZGE4MzZmOTYzYmNjZDg1Zjg1ZDU3ZDQzMzVjZmRjNmExNzAzOWYyNzQzNjFhMThiMTNjIiwiYWxnIjoiUlMyNTYifQ
 .
-eyJpc3MiOiJodHRwczovL2lkcC5pbnQuaWRlbnRpdHlzYW5kYm94Lmdvdi8iLCJqdGkiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5eiIsImlhdCI6MTU5NTUzMjE3OCwiYXVkIjoiaHR0cHM6Ly9hZ2VuY3kuZXhhbXBsZS5nb3YvZXZlbnRzIiwiZXZlbnRzIjp7Imh0dHBzOi8vc2NoZW1hcy5vcGVuaWQubmV0L3NlY2V2ZW50L3Jpc2MvZXZlbnQtdHlwZS9pZGVudGlmaWVyLXJlY3ljbGVkIjp7InN1YmplY3QiOnsic3ViamVjdF90eXBlIjoiZW1haWwiLCJlbWFpbCI6ImVtYWlsQGV4YW1wbGUuY29tIn19fX0
+eyJpc3MiOiJodHRwczovL2lkcC5pbnQuaWRlbnRpdHlzYW5kYm94Lmdvdi8iLCJpYXQiOjE1OTU1MzIxNzgsImV4cCI6MTU5NTU3NTM3OCwianRpIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXoiLCJhdWQiOiJodHRwczovL2FnZW5jeS5leGFtcGxlLmdvdi9ldmVudHMiLCJldmVudHMiOnsiaHR0cHM6Ly9zY2hlbWFzLm9wZW5pZC5uZXQvc2VjZXZlbnQvcmlzYy9ldmVudC10eXBlL2FjY291bnQtcHVyZ2VkIjp7InN1YmplY3QiOnsic3ViamVjdF90eXBlIjoiaXNzLXN1YiIsImlzcyI6Imh0dHBzOi8vaWRwLmludC5pZGVudGl0eXNhbmRib3guZ292LyIsInN1YiI6IjEyM2Q0ZjU2LWprbDctODkxMDExLXQxMnZ3LXkxM2ExNDE1ZDE2MTdnaGkxOSJ9fX19
 .
-KS0KvsV0eIRIhvg8wGdN6luIgsXi4nqp9ZY3OF2ft2fUwsk5rk2O_e2-I2Lf8yj0HN1BQ8IIAChWB9_dv-FMAFhShcCpuSHP_dQzBXLATc57PC0fAOZwqAgBuwnB08Z6o_I0OyBZCla5SctYwk1mfK0Wyup7EHdszvuc3i8K5uJV0bPii-VKbJ3YFnMcJD3OVaU3CkaJTqnmdtxYb02uWvImK5D3H9aPgQgJUYsARN-qMmcn5vUGCxWXpMmV53X-Czcf9RGBiK4ZLHL4st2Sxjza3UzC_p_S82rff_g-pJvZbIXL_II02gF9jOsMXELfaX40_SFsnyY6HDCOy3HIAw
+dBZSNb6JQB86H-GAfEVvO2aBD-_noaxA8iFiUWY3HfLkK1h57Yvqzgzcvk_cJtDJtUlaR8IvciunbLHL_iYhKoAtqTuJmNZcg-Ioax2LntYPH3MgN9GdehB_N-U_NceHvGCja3Cj1aDpN-wIjSL1d4PrYXg5w9fhO11amM1RvBSJcsvadUTuUD9ZrSVhw4mjmMbgH3GESKx5HaNuajJ3u3gvnVq7-DkTSotEQjjyGSgcuUkLsSwBdSv6-uC0JnAnvSMPSXI4h8JWQrFk9xiiRxN0LQVb8N5ZxkHgQE9tsR7TgZft90Q1_DkUs_xKfjePJvLv_F0QcUeeVTD1lmey9g
 ```
 
 #### HTTP Request
@@ -338,7 +338,7 @@ KS0KvsV0eIRIhvg8wGdN6luIgsXi4nqp9ZY3OF2ft2fUwsk5rk2O_e2-I2Lf8yj0HN1BQ8IIAChWB9_d
   Time at which the JWT was issued, an integer timestamp representing the number of seconds since the Unix Epoch.
 
 * **iss** (string)
-  The issuer of this SET, which will be Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov`. In production, this is `https://secure.login.gov`.
+  The issuer of this SET, which will be Login.gov's issuer, the root URL for Login.gov. In the agency integration environment, this is `https://idp.int.identitysandbox.gov/`. In production, this is `https://secure.login.gov/`.
 
 * **jti** (required)
   JWT Identifier. This will be a random, unique identifier for this event, you should be able to de-duplicate based on this.
