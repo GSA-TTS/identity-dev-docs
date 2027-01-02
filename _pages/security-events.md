@@ -358,6 +358,7 @@ Login.gov sends the event again if your server can't be reached, or if it answer
 * If your answer has a `Retry-After` header, Login.gov waits at least that long.
 * The same token is sent each time. Its `jti` doesn't change, so you can use it to ignore an event you have already handled.
 * An event is never sent after its token expires, 12 hours after it was issued.
+* Events can arrive out of order. Compare `iat` to tell which is newer.
 * If many requests to your address fail in a row, Login.gov stops sending to it for 15 minutes at a time. Waiting events are sent afterwards, if their tokens are still valid.
 
 Any other 400-level status means that you refused the event. Login.gov doesn't send it again.
